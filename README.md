@@ -1,6 +1,6 @@
 # LLM Safety Evaluation Framework
 
-[![CI](https://github.com/<your-username>/llm-safety-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/llm-safety-eval/actions/workflows/ci.yml)
+[![CI](https://github.com/rugvedshete/llm-safety-evaluation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/rugvedshete/llm-safety-evaluation-framework/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![Java](https://img.shields.io/badge/java-21-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
