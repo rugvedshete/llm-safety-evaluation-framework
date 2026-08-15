@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+    id 'groovy'
+    id 'application'
+}
+
+group = 'com.llmsafety'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // REST API
+    implementation 'com.sparkjava:spark-core:2.9.4'
+    implementation 'org.slf4j:slf4j-simple:2.0.13'
+
+    // JSON
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // Persistence (PostgreSQL in prod, H2 for local dev / tests -- see README)
+    implementation 'org.postgresql:postgresql:42.7.4'
+    implementation 'com.h2database:h2:2.3.232'
+
+    // Testing (Spock, per JD stack)
+    testImplementation platform('org.spockframework:spock-bom:2.4-M4-groovy-4.0')
+    testImplementation 'org.spockframework:spock-core'
+    testImplementation 'org.apache.groovy:groovy:4.0.22'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.11.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.11.0'
+}
+
+application {
+    mainClass = 'com.llmsafety.api.Application'
+}
+
+test {
+    useJUnitPlatform()
+}

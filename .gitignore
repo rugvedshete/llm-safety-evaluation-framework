@@ -1,6 +1,31 @@
-venv/
-.env
+# --- Python ---
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# --- Secrets ---
+.env
+
+# --- Reports (generated) ---
 reports/*.csv
+!reports/.gitkeep
+
+# --- Java / Gradle ---
+java-api/.gradle/
+java-api/build/
+java-api/out/
+*.class
+
+# --- IDE ---
+.idea/
 .vscode/
+*.iml
+
+# --- OS ---
+.DS_Store
